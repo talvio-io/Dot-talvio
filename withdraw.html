@@ -37,17 +37,24 @@
 const CONTRACT = "0x7169a6b08210d7568f146da02431A8D4270ce63c";
 const OWNER = "0x3a9d0a2684845d3d502477d3017b48f3d962e458";
 const WITHDRAW_SEL = "0x3ccfd60b"; // withdraw()
-const RPC = "https://bsc-dataseed.binance.org";
+const RPCS = ["https://bsc-dataseed.binance.org","https://bsc-dataseed1.defibit.io","https://bsc-dataseed1.ninicoin.io","https://bsc-dataseed2.binance.org"];
 const log = (m, warn) => { const el = document.getElementById('log'); el.innerHTML += (warn ? '<span class="warn">' + m + '</span>' : m) + "\n"; };
 let signer = null;
 
 async function refreshBalance() {
-  try {
-    const p = new ethers.JsonRpcProvider(RPC);
-    const b = await p.getBalance(CONTRACT);
-    document.getElementById('bal').textContent = ethers.formatEther(b) + " BNB";
-    return b;
-  } catch (e) { document.getElementById('bal').textContent = "RPC error"; return null; }
+  if (signer) {
+    try { const b = await signer.provider.getBalance(CONTRACT); document.getElementById('bal').textContent = ethers.formatEther(b) + " BNB"; return b; } catch (e) {}
+  }
+  for (const u of RPCS) {
+    try {
+      const p = new ethers.JsonRpcProvider(u);
+      const b = await p.getBalance(CONTRACT);
+      document.getElementById('bal').textContent = ethers.formatEther(b) + " BNB";
+      return b;
+    } catch (e) { /* try next RPC */ }
+  }
+  document.getElementById('bal').textContent = "RPC busy — tap Connect to read via wallet";
+  return null;
 }
 refreshBalance();
 
