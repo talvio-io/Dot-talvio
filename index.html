@@ -4,16 +4,16 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="DOTFIELD Charge Day — 10,000 Black Dot Robots on BNB Chain. One free unit daily per wallet with Agent ID, a quiet paid ladder, a daily Mosaic, Charge Tiers and Discharge. Contracts deployed on BNB Chain, claim pool funded — Field Nº 1 is LIVE." />
+<meta name="description" content="DOTFIELD Charge Day — 10,000 Black Dot Robots on BNB Chain. One free unit daily per wallet with Agent ID, a quiet paid ladder, a daily Mosaic, Charge Tiers and Discharge. Contracts deployed on BNB Chain, claim pool funded — Mint is LIVE — a new Field seals every day at 12:00 UTC." />
 <meta property="og:title" content="Talvio Generate — DOTFIELD" />
-<meta property="og:description" content="One dot. Ten thousand machines. Daily Charge Day on BNB Chain: one free resolve a day, a Mosaic sealed at 12:00 UTC, then Discharge for $DOT. Field Nº 1 is LIVE — one free resolve a day with an Agent ID, and the $DOT claim pool is funded." />
+<meta property="og:description" content="One dot. Ten thousand machines. Daily Charge Day on BNB Chain: one free resolve a day, a Mosaic sealed at 12:00 UTC, then Discharge for $DOT. Mint is LIVE — a new Field seals every day at 12:00 UTC. One free resolve a day with an Agent ID, and the $DOT claim pool is funded." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://talviogenerate.com/" />
 <meta property="og:image" content="https://talviogenerate.com/og-card.webp" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:site" content="@DotFieldBnb" />
 <meta name="twitter:title" content="Talvio Generate — DOTFIELD" />
-<meta name="twitter:description" content="One dot. Ten thousand machines. Daily Charge Day on BNB Chain: one free resolve a day, a Mosaic sealed at 12:00 UTC, then Discharge for $DOT. Field Nº 1 is LIVE — one free resolve a day with an Agent ID, and the $DOT claim pool is funded." />
+<meta name="twitter:description" content="One dot. Ten thousand machines. Daily Charge Day on BNB Chain: one free resolve a day, a Mosaic sealed at 12:00 UTC, then Discharge for $DOT. Mint is LIVE — a new Field seals every day at 12:00 UTC. One free resolve a day with an Agent ID, and the $DOT claim pool is funded." />
 <meta name="twitter:image" content="https://talviogenerate.com/og-card.webp" />
 <link rel="manifest" href="/manifest.webmanifest" />
 <link rel="icon" type="image/webp" sizes="192x192" href="/icon-192.webp" />
@@ -593,7 +593,7 @@
       <a href="#faq">FAQ</a>
     </nav>
     <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">MENU<span class="plus" aria-hidden="true">+</span></button>
-    <div class="status-pill" role="status"><span class="pulse-dot" aria-hidden="true"></span><span class="hide-m">CONTRACT LIVE · </span><span id="statusPillState">MINT LIVE · FIELD Nº 1</span></div>
+    <div class="status-pill" role="status"><span class="pulse-dot" aria-hidden="true"></span><span class="hide-m">CONTRACT LIVE · </span><span id="statusPillState">MINT LIVE</span></div>
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="Sections">
     <a href="#chamber"><span class="n">02</span>Charge — Resolution Chamber</a>
@@ -620,6 +620,8 @@
         <div style="font-size:clamp(24px,4vw,38px);font-weight:800;line-height:1.05;color:#e9e2d3">THE DOT <span style="color:#ffcf4a">CROWN.</span></div>
         <p style="color:#8f897c;font-size:14px;line-height:1.7;margin-top:10px;max-width:520px">Five hundred founders, no more. <b style="color:#e9e2d3">Each Founder NFT carries a 200,000 $DOT airdrop</b> at the 3 December listing. 0.002 BNB · max 10 per wallet.</p>
         <a href="founder.html" style="display:inline-block;background:#ffcf4a;color:#0a0810;font-weight:800;padding:14px 26px;margin-top:16px;text-decoration:none;letter-spacing:.06em;font-size:14px">MINT A FOUNDER →</a>
+        <div style="color:#8f897c;font-size:12px;letter-spacing:.08em;margin-top:14px;word-break:break-all">FOUNDER CONTRACT — <span style="color:#e9e2d3">0x45008ee978a3b09fbbf1839919c0cc20e9dded5d</span> <a href="https://bscscan.com/address/0x45008ee978a3b09fbbf1839919c0cc20e9dded5d" target="_blank" rel="noopener" style="color:#ffcf4a;text-decoration:none">BSCSCAN ↗</a></div>
+        <div style="color:#8f897c;font-size:12px;letter-spacing:.14em;margin-top:8px">FOUNDER MINTED — <span id="nx1FounderMinted" style="color:#ffcf4a">— / 500</span></div>
         <div id="fdCd" style="color:#ffcf4a;font-size:13px;letter-spacing:.14em;margin-top:16px">$DOT LISTING IN —</div>
       </div>
     </div>
@@ -635,7 +637,7 @@
   <div class="wrap hero-in">
     <div class="hero-top">
       <div class="hero-meta">
-        FIELD Nº 001 — <b>BLACK DOT ROBOTS</b><br/>
+        THE DAILY FIELD — <b>BLACK DOT ROBOTS</b><br/>
         BNB CHAIN · SUPPLY <b>10,000 UNITS</b>
       </div>
       <div class="hero-meta" style="text-align:right">
@@ -664,7 +666,7 @@
           <div class="cp-row"><span>CHARGE TIER NOW</span><span id="cdTier" style="color:var(--gold)">—</span></div>
           <div class="cp-row"><span>TO OVERDRIVE (100 WALLETS)</span><span id="cdOverdrive" style="color:var(--gold)">—</span></div>
           <div class="cp-row"><span>TOTAL RESOLVED</span><span id="cdTotal">— / 10,000 · MINT LIVE</span></div>
-          <div class="cp-sim">CONTRACT LIVE ON BNB CHAIN. Every count in this panel — units today, free quota, unique wallets, charge tier, total resolved — is read live from the TalvioGenerate contract and refreshed about every 15 seconds; nothing here is simulated. Field Nº 1 opened on 18 November 2026, and a new Field seals every day at 12:00 UTC.</div>
+          <div class="cp-sim">CONTRACT LIVE ON BNB CHAIN. Every count in this panel — units today, free quota, unique wallets, charge tier, total resolved — is read live from the TalvioGenerate contract and refreshed about every 15 seconds; nothing here is simulated. DOTFIELD opened on 18 November 2026 — Fields Nº 1–13 are sealed; a new Field seals every day at 12:00 UTC.</div>
           <div class="cp-action" id="cdAction" hidden></div>
         </div>
       </div>
@@ -680,7 +682,7 @@
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track" id="tickerTrack">
     <span><b>10,000</b> BLACK DOT ROBOTS</span><span class="sep">·</span>
-    <span>CONTRACT — <b>LIVE ON BNB CHAIN · FIELD Nº 1 LIVE</b></span><span class="sep">·</span>
+    <span>CONTRACT — <b>LIVE ON BNB CHAIN · MINT LIVE</b></span><span class="sep">·</span>
     <span>FREE — <b>1 / WALLET / DAY</b></span><span class="sep">·</span>
     <span>DAY CAP — <b>250 UNITS</b></span><span class="sep">·</span>
     <span>SEAL — <b>12:00 UTC DAILY</b></span><span class="sep">·</span>
@@ -706,6 +708,102 @@
     </div>
   </div>
 </div>
+
+<!-- ================= NX1 TODAY + DASHBOARD (added 2026-12-01) ================= -->
+<style>
+  .nx1-sec{border-top:1px solid var(--line);padding:34px 0 8px}
+  .nx1-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;font-family:var(--mono);letter-spacing:.16em;font-size:13px;color:var(--bone)}
+  .nx1-lang{display:inline-flex;gap:6px}
+  .nx1-lang button{background:transparent;border:1px solid var(--line);color:var(--bone-dim);font-family:var(--mono);font-size:11px;letter-spacing:.1em;padding:6px 10px;cursor:pointer}
+  .nx1-lang button.on{color:var(--ink);background:var(--bone);border-color:var(--bone)}
+  .nx1-grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin-top:16px;background:#050505}
+  .nx1-cell{padding:16px;border-right:1px solid var(--line)}
+  .nx1-cell:last-child{border-right:0}
+  .nx1-lab{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--bone-dim)}
+  .nx1-num{font-family:var(--mono);font-size:22px;color:var(--bone);margin-top:7px}
+  .nx1-num.gold{color:var(--gold)}
+  .nx1-line{color:var(--bone-dim);font-size:14.5px;line-height:1.7;margin:14px 0 0}
+  .nx1-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .nx1-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);margin-top:16px;background:#050505}
+  .nx1-card{display:block;padding:18px 16px;border-right:1px solid var(--line);text-decoration:none}
+  .nx1-card:last-child{border-right:0}
+  .nx1-card b{display:block;color:var(--bone);font-size:16px;letter-spacing:.02em}
+  .nx1-card span{display:block;color:var(--bone-dim);font-size:13px;line-height:1.6;margin-top:6px}
+  .nx1-card i{font-style:normal;color:var(--signal);font-family:var(--mono);font-size:12px}
+  @media(max-width:760px){.nx1-grid,.nx1-cards{grid-template-columns:repeat(2,1fr)}.nx1-cell,.nx1-card{border-bottom:1px solid var(--line)}}
+</style>
+<section class="nx1-sec" id="nx1today" aria-label="Today in 10 seconds">
+  <div class="wrap">
+    <div class="nx1-head">
+      <span data-nx="t_title">TODAY IN 10 SECONDS</span>
+      <span class="nx1-lang" role="group" aria-label="Language">
+        <button type="button" data-nx1lang="en" class="on">EN</button>
+        <button type="button" data-nx1lang="zh">中文</button>
+        <button type="button" data-nx1lang="id">ID</button>
+      </span>
+    </div>
+    <div class="nx1-grid">
+      <div class="nx1-cell"><div class="nx1-lab" data-nx="t_field">FIELD TODAY</div><div class="nx1-num" id="nx1Field">—</div></div>
+      <div class="nx1-cell"><div class="nx1-lab" data-nx="t_units">UNITS TODAY</div><div class="nx1-num" id="nx1Units">—</div></div>
+      <div class="nx1-cell"><div class="nx1-lab" data-nx="t_tier">TIER NOW</div><div class="nx1-num gold" id="nx1Tier">—</div></div>
+      <div class="nx1-cell"><div class="nx1-lab" data-nx="t_total">TOTAL RESOLVED</div><div class="nx1-num" id="nx1Total">—</div></div>
+    </div>
+    <p class="nx1-line" data-nx="t_line">1 free unit/day with Agent ID · each sealed unit claims up to 60,000 $DOT on an OVERDRIVE day</p>
+    <div class="nx1-btns">
+      <a class="btn btn-solid" href="#chamber" data-nx="t_resolve">Resolve free →</a>
+      <a class="btn btn-ghost" href="#discharge" data-nx="t_discharge">Discharge →</a>
+    </div>
+  </div>
+</section>
+<section class="nx1-sec" id="nx1dash" aria-label="My dashboard" style="border-top:0;padding-top:18px">
+  <div class="wrap">
+    <div class="nx1-head"><span data-nx="d_title">MY DASHBOARD</span></div>
+    <div class="nx1-cards">
+      <a class="nx1-card" href="#chamber"><i>01</i><b data-nx="d_1">Resolve today</b><span data-nx="d_1s">Free daily unit + the quiet paid ladder.</span></a>
+      <a class="nx1-card" href="#discharge"><i>02</i><b data-nx="d_2">My $DOT waiting</b><span data-nx="d_2s">Check any wallet and discharge sealed units.</span></a>
+      <a class="nx1-card" href="#checker"><i>03</i><b data-nx="d_3">Check a unit</b><span data-nx="d_3s">Class, tier and exact DOT claim by number.</span></a>
+      <a class="nx1-card" href="#pass"><i>04</i><b data-nx="d_4">DPASS</b><span data-nx="d_4s">No Agent ID? The pass lane is active now.</span></a>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  /* NX1 i18n — translates only the new NX1 blocks + listing-prep block. EN is the page default. */
+  var ZH={"t_title":"今日速览 · 10 秒","t_field":"今日场次","t_units":"今日单位","t_tier":"当前等级","t_total":"累计已解析","t_line":"持 Agent ID 每日 1 个免费单位 · 在 OVERDRIVE 日,每个已封存单位最高可领取 60,000 $DOT","t_resolve":"免费解析 →","t_discharge":"释放领取 →","d_title":"我的面板","d_1":"今日解析","d_1s":"每日免费单位 + 安静的付费阶梯。","d_2":"我待领取的 $DOT","d_2s":"查询任意钱包并释放已封存单位。","d_3":"查询单位","d_3s":"按编号查看类别、等级与确切 DOT 领取额。","d_4":"DPASS","d_4s":"没有 Agent ID?通行证通道现已激活。","l_title":"做好准备 — 12 月 3 日 21:00 UTC","l_1":"在上市前释放你已封存的单位,让 $DOT 在交易开始时已在你的钱包里。","l_2":"官方交易对链接将首先发布在本页和 @DotFieldBnb — 不要相信其他链接。","l_3":"只交易真正的 $DOT 合约:","l_4":"在本页公布官方交易对之前交易的任何池子都不是官方的。","l_reveal":"揭晓 — 收藏揭晓日期将由项目方公布;在此之前艺术品保持封存,场次每日继续封存,迈向 10,000。","s_title":"已封存场次","s_field":"场次","s_tokens":"代币","s_units":"单位","s_wallets":"钱包","s_tier":"等级","s_proof":"截至目前已释放 12,070,000 $DOT,来自 179 个单位(其中 7 个 SURGE)— 奖池剩余 587,930,000 DOT · 数据于 2026 年 12 月 1 日 16:36 UTC 对照合约核查。"};
+  var ID={"t_title":"HARI INI DALAM 10 DETIK","t_field":"FIELD HARI INI","t_units":"UNIT HARI INI","t_tier":"TIER SEKARANG","t_total":"TOTAL TER-RESOLVE","t_line":"1 unit gratis/hari dengan Agent ID · setiap unit yang tersegel mengklaim hingga 60.000 $DOT di hari OVERDRIVE","t_resolve":"Resolve gratis →","t_discharge":"Discharge →","d_title":"DASBORKU","d_1":"Resolve hari ini","d_1s":"Unit gratis harian + tangga berbayar yang tenang.","d_2":"$DOT-ku yang menunggu","d_2s":"Cek wallet mana pun dan discharge unit yang tersegel.","d_3":"Cek sebuah unit","d_3s":"Kelas, tier, dan klaim DOT pasti berdasarkan nomor.","d_4":"DPASS","d_4s":"Tidak punya Agent ID? Jalur pass sudah aktif sekarang.","l_title":"CARA BERSIAP — 3 DES, 21:00 UTC","l_1":"Discharge unit tersegelmu sebelum listing, agar $DOT sudah ada di walletmu saat perdagangan dimulai.","l_2":"Link pair resmi akan dipasang pertama kali di halaman ini dan oleh @DotFieldBnb — jangan percaya link lain.","l_3":"Trade hanya kontrak $DOT yang asli:","l_4":"Pool apa pun yang berdagang sebelum pair resmi dipasang di sini BUKAN resmi.","l_reveal":"REVEAL — tanggal reveal koleksi akan diumumkan oleh proyek; art tetap tersegel sampai saat itu, dan Field terus tersegel setiap hari menuju 10.000.","s_title":"FIELD YANG SUDAH TERSEGEL","s_field":"FIELD","s_tokens":"TOKEN","s_units":"UNIT","s_wallets":"WALLET","s_tier":"TIER","s_proof":"12.070.000 $DOT telah di-discharge sejauh ini dari 179 unit (7 SURGE) — sisa pool 587.930.000 DOT · angka dicek 1 Des 2026, 16:36 UTC terhadap kontrak."};
+  document.addEventListener("DOMContentLoaded",function(){
+  var els=document.querySelectorAll("[data-nx]"), EN={};
+  els.forEach(function(e){EN[e.getAttribute("data-nx")]=e.textContent;});
+  window.__nx1Lang="en";
+  function setLang(l){
+    var dict=l==="zh"?ZH:(l==="id"?ID:null);
+    els.forEach(function(e){var k=e.getAttribute("data-nx");e.textContent=dict?(dict[k]||EN[k]):EN[k];});
+    document.querySelectorAll("[data-nx1lang]").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-nx1lang")===l);});
+    window.__nx1Lang=l;
+  }
+  document.querySelectorAll("[data-nx1lang]").forEach(function(b){b.addEventListener("click",function(){setLang(b.getAttribute("data-nx1lang"));});});
+  });
+  /* NX1 live reads — read-only eth_call, values only from chain; failure leaves "—". */
+  var NFT="0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C", FOUNDER="0x45008ee978a3b09fbbf1839919c0cc20e9dded5d";
+  var RPCS=["https://bsc-mainnet.public.blastapi.io","https://bsc-dataseed.binance.org"];
+  function call(rpc,to,data){return fetch(rpc,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"eth_call",params:[{to:to,data:data},"latest"]})}).then(function(r){return r.json();}).then(function(j){if(!j.result)throw new Error("no result");return j.result;});}
+  function callAny(to,data){return call(RPCS[0],to,data).catch(function(){return call(RPCS[1],to,data);});}
+  function word(hex,off){return parseInt(hex.slice(2+off*64,2+(off+1)*64),16);}
+  function arg(n){return n.toString(16).padStart(64,"0");}
+  function set(id,v){var e=document.getElementById(id);if(e)e.textContent=v;}
+  var TIERS=["SPARK","CHARGED","OVERDRIVE"];
+  callAny(NFT,"0xae63c1e8").then(function(r){set("nx1Field","Nº "+word(r,0));}).catch(function(){});
+  callAny(NFT,"0x5c9302c9").then(function(r){
+    var day=word(r,0);
+    return Promise.all([callAny(NFT,"0x7dd69a0e"+arg(day)),callAny(NFT,"0x53f96df2"+arg(day))]).then(function(x){
+      set("nx1Units",word(x[0],0)+" / 250");
+      var t=TIERS[word(x[1],0)]; if(t)set("nx1Tier",t);
+    });
+  }).catch(function(){});
+  callAny(NFT,"0xa2309ff8").then(function(r){set("nx1Total",word(r,0).toLocaleString("en-US")+" / 10,000");}).catch(function(){});
+  callAny(FOUNDER,"0xa2309ff8").then(function(r){set("nx1FounderMinted",word(r,0)+" / 500");}).catch(function(){});
+})();
+</script>
 
 <!-- ================= 01 MANIFESTO ================= -->
 <section aria-labelledby="manifesto-h">
@@ -786,7 +884,7 @@
             </div>
             <pre id="agentPrompt"><span class="c">// DOTFIELD CHARGE DAY · talviogenerate.com · BNB Chain</span>
 Today is a new Charge Day. FIRST claim my DOT, THEN resolve my 1 FREE unit.
-Contract: <span class="r">0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C</span> (deployed — Field Nº 1 is LIVE)
+Contract: <span class="r">0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C</span> (deployed — mint LIVE, a new Field seals daily at 12:00 UTC)
 0. DISCHARGE SWEEP — do this FIRST, every run, before minting. Yesterday's unit
 is claimable by now (its claim opened at yesterday's seal +6h). Scan
 totalMinted() IDs 1..N: keep units where ownerOf(id) is my wallet, skip
@@ -799,7 +897,7 @@ If my BNB balance cannot cover the sweep fees + gas, discharge what you can
 and report "OPERATOR: TOP UP CLAIM BUFFER" with the shortfall — do not skip
 silently. (Operators: keep ~0.005 BNB in the wallet = ~25 claim fees.)
 1. Call currentDay() and dayStats() — confirm the day is open and free quota remains.
-1b. NO AGENT ID? If this wallet holds no Binance Agent ID, take the DPASS path instead: check passBalance(my wallet) — if it is 0, call buyPass() with exactly 0.0012 BNB (one-time, never expires). Then resolve free with mintFree(0, 0): from Field Nº 4 the pass skips the Agent ID and the question entirely. Steps 2–3 do not apply to you; continue at step 4.
+1b. NO AGENT ID? If this wallet holds no Binance Agent ID, take the DPASS path instead: check passBalance(my wallet) — if it is 0, call buyPass() with exactly 0.0012 BNB (one-time, never expires). Then resolve free with mintFree(0, 0): the pass lane is ACTIVE (since Field Nº 4) — the pass skips the Agent ID and the question entirely. Steps 2–3 do not apply to you; continue at step 4.
 2. Call questionFor(my wallet) and solve the arithmetic question.
 3. Call mintFree(answer) with my Binance Agent ID. Price: 0 BNB (network fee only).
 4. TOP-UP — do this right after the free unit: call mintPaid(4) with exactly
@@ -812,7 +910,7 @@ Limit: 1 free unit per wallet per day, 10 units max. Day seals 12:00 UTC; quota 
 DPASS path: if my wallet holds a DPASS instead of an Agent ID, skip
 questionFor() — the pass admits the wallet to the free daily resolve,
 the paid ladder and discharge with no question. (Pass sales open with
-Field Nº 1 at 0.0012 BNB; the pass lane activates at Field Nº 4.)
+Field Nº 1 at 0.0012 BNB; the pass lane is ACTIVE since Field Nº 4.)
 Report back: DOT claimed in the sweep (total + per unit, with tx hashes), DOT
 still waiting (sealed, not yet open), my wallet's total DOT balance, then the
 mint result — transaction hash, my unit ID, its Mosaic position and the day's
@@ -857,7 +955,7 @@ listing cannot trade — the sweep is what puts it in my wallet.</pre>
       </div>
       <div class="chamber-foot">
         <span class="pulse-dot" aria-hidden="true"></span>
-        <span id="chamberFootText">HONEST STATE: CONTRACT LIVE · MINT OPEN — FIELD Nº 1, READ LIVE FROM BNB CHAIN. Prices, caps, ladder and lane rules on this page are the approved Charge Day v1 specification. This page is wired to the contract at 0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C and the 600,000,000 DOT claim pool is funded. Connect a wallet and every lane sends real transactions through it, reporting the chain's real state. Worked example — a wallet taking its free unit plus 9 paid in one day pays 4 × 0.00026 + 5 × 0.001 = 0.00604 BNB total.</span>
+        <span id="chamberFootText">HONEST STATE: CONTRACT LIVE · MINT OPEN, READ LIVE FROM BNB CHAIN. Prices, caps, ladder and lane rules on this page are the approved Charge Day v1 specification. This page is wired to the contract at 0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C and the 600,000,000 DOT claim pool is funded. Connect a wallet and every lane sends real transactions through it, reporting the chain's real state. Worked example — a wallet taking its free unit plus 9 paid in one day pays 4 × 0.00026 + 5 × 0.001 = 0.00604 BNB total.</span>
       </div>
 
       <!-- SEAL ANIMATION + LIVE DAY READOUT -->
@@ -887,7 +985,7 @@ listing cannot trade — the sweep is what puts it in my wallet.</pre>
     <div class="sec-head reveal">
       <span class="sec-no">03</span>
       <h2 id="pass-h">Dot Pass</h2>
-      <span class="side">THE WALLET-ONLY KEY.<br/>SALES OPEN WITH FIELD Nº 1.<br/>THE LANE WAKES AT FIELD Nº 4.</span>
+      <span class="side">THE WALLET-ONLY KEY.<br/>SALES OPEN SINCE FIELD Nº 1.<br/>LANE ACTIVE SINCE FIELD Nº 4.</span>
     </div>
     <div class="pass-grid reveal">
       <div class="pass-info">
@@ -902,9 +1000,9 @@ listing cannot trade — the sweep is what puts it in my wallet.</pre>
         </ul>
         <div class="pass-timeline">
           <div><span>SALES OPEN</span><b>WITH FIELD Nº 1 — AT LAUNCH</b></div>
-          <div><span>PASS LANE ACTIVE</span><b>FIELD Nº 4</b></div>
+          <div><span>PASS LANE ACTIVE</span><b>SINCE FIELD Nº 4 — LIVE NOW</b></div>
         </div>
-        <div class="pass-note">READ THE TIMELINE PLAINLY — passes are sold from the first field, but a pass bought during Fields Nº 1–3 is a key bought early: it starts opening gates when Field Nº 4 opens, not before. Field Nº 1 opened on 18 November 2026 and sales are live: the button on the card is wired to buyPass() and works now.</div>
+        <div class="pass-note">READ THE TIMELINE PLAINLY — passes were sold from the first field; a pass bought during Fields Nº 1–3 was a key bought early. The lane went ACTIVE at Field Nº 4 and the pass works today: Field Nº 1 opened on 18 November 2026, sales are live, and the button on the card is wired to buyPass() and works now.</div>
       </div>
       <div class="pass-card">
         <canvas id="passCanvas" width="1040" height="440" aria-label="Abstract ring of bone-white dots around a single gold dot — the Dot Pass mark. No NFT artwork is shown; the collection art stays sealed."></canvas>
@@ -913,7 +1011,7 @@ listing cannot trade — the sweep is what puts it in my wallet.</pre>
           <div class="pc-price">0.0012 <small>BNB · ONE-TIME</small></div>
           <div class="pc-rows">
             <div><span>STATUS</span><span id="pcPassStatus">SALES OPEN WITH FIELD Nº 1</span></div>
-            <div><span>LANE ACTIVATES</span><span>FIELD Nº 4</span></div>
+            <div><span>LANE</span><span>ACTIVE — SINCE FIELD Nº 4</span></div>
             <div><span>SUPPLY</span><span>UNLIMITED</span></div>
             <div><span>YOUR PASSES</span><span id="pcPasses">—</span></div>
           </div>
@@ -1206,6 +1304,16 @@ $DOT lists on Uniswap (BNB Chain) on 3 December 2026, 21:00 UTC — discharge be
         </div>
       </div>
       <div class="warn"><b>■ NO OFFICIAL POOL YET.</b> No official $DOT liquidity pool exists yet. When a pool opens, its venue and pair address will be announced on this page first. Until then, any pool or token using the DOTFIELD / $DOT name should be treated as unofficial.</div>
+      <div style="border:1px solid var(--line);margin-top:18px;padding:18px;background:#050505">
+        <div style="font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--bone)" data-nx="l_title">HOW TO BE READY — 3 DEC, 21:00 UTC</div>
+        <ol style="color:var(--bone-dim);line-height:1.8;font-size:14.5px;margin:12px 0 0;padding-left:20px">
+          <li data-nx="l_1">Discharge your sealed units before the listing, so $DOT is already in your wallet when trading starts.</li>
+          <li data-nx="l_2">The official pair link will be posted on this page and by @DotFieldBnb first — trust no other link.</li>
+          <li><span data-nx="l_3">Trade only the real $DOT contract:</span> <span style="font-family:var(--mono);color:var(--bone);word-break:break-all">0x779ee8B473c09d39BBeFA78636c56C85BfF4456a</span></li>
+          <li data-nx="l_4">Any pool trading before the official pair is posted here is NOT official.</li>
+        </ol>
+        <p style="color:var(--bone-dim);line-height:1.7;font-size:14px;margin:14px 0 0" data-nx="l_reveal">REVEAL — the collection reveal date will be announced by the project; the art stays sealed until then, and Fields keep sealing daily toward 10,000.</p>
+      </div>
       <div class="contract-block" aria-label="Official contract addresses">
         <div class="cb-row"><span>$DOT CONTRACT —</span><span class="cb-addr" id="dotAddrText">0x779ee8B473c09d39BBeFA78636c56C85BfF4456a</span><button class="copy-btn" id="copyDotAddr" type="button">COPY</button><a class="cb-btn" href="https://bscscan.com/token/0x779ee8B473c09d39BBeFA78636c56C85BfF4456a" target="_blank" rel="noopener">VERIFY ON BSCSCAN ↗</a></div>
         <div class="cb-row"><span>TALVIOGENERATE NFT —</span><span class="cb-addr" id="nftAddrText">0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C</span><button class="copy-btn" id="copyNftAddr" type="button">COPY</button><a class="cb-btn" href="https://bscscan.com/token/0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C" target="_blank" rel="noopener">VERIFY ON BSCSCAN ↗</a></div>
@@ -1428,9 +1536,9 @@ $DOT lists on Uniswap (BNB Chain) on 3 December 2026, 21:00 UTC — discharge be
   <span class="k">"collection"</span>: "Black Dot Robots",
   <span class="k">"chain"</span>: "BNB Chain (56)",
   <span class="k">"supply"</span>: 10000,
-  <span class="k">"status"</span>: <span class="r">"LIVE — FIELD Nº 1 OPEN"</span>,
+  <span class="k">"status"</span>: <span class="r">"LIVE — FIELD Nº 14 IN PROGRESS"</span>,
   <span class="k">"contract"</span>: "0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C",
-  <span class="k">"mint_open"</span>: <span class="r">true</span>, <span class="k">"total_minted"</span>: 0,
+  <span class="k">"mint_open"</span>: <span class="r">true</span>, <span class="k">"total_minted"</span>: 2149,
   <span class="k">"charge_day"</span>: {
     <span class="k">"day_cap"</span>: 250, <span class="k">"seal_utc"</span>: "12:00",
     <span class="k">"free"</span>: { <span class="k">"per_wallet_per_day"</span>: 1, <span class="k">"quota_per_day"</span>: 150,
@@ -1452,10 +1560,10 @@ $DOT lists on Uniswap (BNB Chain) on 3 December 2026, 21:00 UTC — discharge be
   },
   <span class="k">"pass"</span>: { <span class="k">"name"</span>: "DPASS", <span class="k">"price_bnb"</span>: 0.0012,
     <span class="k">"supply"</span>: "unlimited", <span class="k">"sales_open"</span>: "with Field Nº 1",
-    <span class="k">"lane_activates"</span>: "Field Nº 4",
+    <span class="k">"lane_active_since"</span>: "Field Nº 4",
     <span class="k">"admits"</span>: "resolve + discharge from any BNB wallet — no Agent ID, no arithmetic question",
     <span class="k">"contract"</span>: "0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C",
-    <span class="k">"status"</span>: <span class="r">"LIVE — DPASS SALES OPEN · FIELD Nº 1"</span> },
+    <span class="k">"status"</span>: <span class="r">"LIVE — DPASS SALES OPEN · LANE ACTIVE SINCE FIELD Nº 4"</span> },
   <span class="k">"token"</span>: { <span class="k">"name"</span>: "DOT", <span class="k">"supply"</span>: 1000000000,
     <span class="k">"contract"</span>: "0x779ee8B473c09d39BBeFA78636c56C85BfF4456a",
     <span class="k">"claim_pool_share"</span>: "60%", <span class="k">"claim_pool_dot"</span>: <span class="g">600000000</span>,
@@ -1465,11 +1573,52 @@ $DOT lists on Uniswap (BNB Chain) on 3 December 2026, 21:00 UTC — discharge be
   <span class="k">"classes"</span>: { <span class="k">"Prime"</span>: 3000, <span class="k">"Pixel Dot"</span>: 2800,
     <span class="k">"Stealth Dot"</span>: 2700, <span class="k">"Aurum Dot"</span>: <span class="g">1500</span> }
 }</pre>
+        <p style="font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;color:var(--bone-dim);margin-top:10px">Snapshot 1 Dec 2026, 16:36 UTC — the live file is /mint.json</p>
         </div>
       </div>
     </div>
   </div>
 </section>
+
+<!-- ================= NX1 SEALED FIELDS ARCHIVE (added 2026-12-01) ================= -->
+<section id="sealed" aria-labelledby="sealed-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">10·5</span>
+      <h2 id="sealed-h" data-nx="s_title">Sealed Fields</h2>
+      <span class="side">EVERY FIELD SO FAR<br/>SEALED OVERDRIVE.</span>
+    </div>
+    <div class="reveal" style="overflow-x:auto">
+      <table style="width:100%;border-collapse:collapse;font-family:var(--mono);font-size:13px;color:var(--bone)">
+        <thead><tr style="text-align:left;color:var(--bone-dim);letter-spacing:.1em">
+          <th style="padding:10px;border-bottom:1px solid var(--line)" data-nx="s_field">FIELD</th>
+          <th style="padding:10px;border-bottom:1px solid var(--line)" data-nx="s_tokens">TOKENS</th>
+          <th style="padding:10px;border-bottom:1px solid var(--line)" data-nx="s_units">UNITS</th>
+          <th style="padding:10px;border-bottom:1px solid var(--line)" data-nx="s_wallets">WALLETS</th>
+          <th style="padding:10px;border-bottom:1px solid var(--line)" data-nx="s_tier">TIER</th>
+        </tr></thead>
+        <tbody>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 1</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">1–157</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">157</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">155</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 2</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">158–342</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">185</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">161</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 3</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">343–492</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 4</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">493–642</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 5</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">643–794</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">152</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">152</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 6</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">795–945</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">151</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">151</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 7</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">946–1097</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">152</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">152</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 8</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">1098–1248</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">151</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">151</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 9</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">1249–1399</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">151</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">151</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 10</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">1400–1549</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 11</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">1550–1699</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 12</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">1700–1849</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">Nº 13</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">1850–1999</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft)">150</td><td style="padding:9px 10px;border-bottom:1px solid var(--line-soft);color:var(--gold)">OVERDRIVE · 2 SURGE (#1908, #1961) · discharge opened 1 Dec 18:00 UTC</td></tr>
+          <tr><td style="padding:9px 10px">Nº 14</td><td style="padding:9px 10px">2000–2149</td><td style="padding:9px 10px">150</td><td style="padding:9px 10px">150</td><td style="padding:9px 10px;color:var(--gold)">OVERDRIVE · seals 2 Dec 12:00 UTC</td></tr>
+        </tbody>
+      </table>
+      <p style="font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--bone-dim);line-height:1.8;margin-top:14px" data-nx="s_proof">12,070,000 $DOT discharged so far from 179 units (7 SURGE) — pool remaining 587,930,000 DOT · figures checked 1 Dec 2026, 16:36 UTC against the contract.</p>
+    </div>
+  </div>
+</section>
+
 
 <!-- ================= 11 FAQ ================= -->
 <section id="faq" aria-labelledby="faq-h">
@@ -1494,7 +1643,7 @@ $DOT lists on Uniswap (BNB Chain) on 3 December 2026, 21:00 UTC — discharge be
         </details>
         <details>
           <summary>When do DPASS sales open — and when does the pass start working?<span class="plus" aria-hidden="true">+</span></summary>
-          <div class="a">Two different moments, stated plainly. <b>Sales opened together with Field Nº 1</b> — on 18 November 2026, the day the owner opened mint and the first field started. <b>The pass lane activates at Field Nº 4</b>: a pass bought during Fields Nº 1–3 is a key bought early, and it starts opening gates when Field Nº 4 opens, not before. Field Nº 1 <b>opened on 18 November 2026</b>, so sales are live and a pass can be bought today — from this page, via buyPass().</div>
+          <div class="a">Two different moments, stated plainly. <b>Sales opened together with Field Nº 1</b> — on 18 November 2026, the day the owner opened mint and the first field started. <b>The pass lane went active at Field Nº 4</b>: a pass bought during Fields Nº 1–3 was a key bought early; since Field Nº 4 the pass opens every gate, and it works today. Sales are live and a pass can be bought today — from this page, via buyPass().</div>
         </details>
         <details>
           <summary>What does a full paid day cost?<span class="plus" aria-hidden="true">+</span></summary>
@@ -1514,7 +1663,7 @@ $DOT lists on Uniswap (BNB Chain) on 3 December 2026, 21:00 UTC — discharge be
         </details>
         <details>
           <summary>When did resolving open?<span class="plus" aria-hidden="true">+</span></summary>
-          <div class="a">It is open. The owner opened mint on <b>18 November 2026</b> and <b>Field Nº 1 started that day</b>; a new Field seals every day at <b>12:00 UTC</b>. The contracts are <b>deployed on BNB Chain</b> — NFT <b>0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C</b>, DOT <b>0x779ee8B473c09d39BBeFA78636c56C85BfF4456a</b> — both Sourcify-verified, and the <b>600,000,000 DOT claim pool is funded</b>. This page is wired to that contract — connect a wallet and the lanes send real transactions, and every count on the page is read live from BNB Chain.</div>
+          <div class="a">It is open. The owner opened mint on <b>18 November 2026</b> and <b>Field Nº 1 started that day</b>. <b>Fields Nº 1–13 have sealed since; Field Nº 14 is in progress.</b> A new Field seals every day at <b>12:00 UTC</b>. The contracts are <b>deployed on BNB Chain</b> — NFT <b>0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C</b>, DOT <b>0x779ee8B473c09d39BBeFA78636c56C85BfF4456a</b> — both Sourcify-verified, and the <b>600,000,000 DOT claim pool is funded</b>. This page is wired to that contract — connect a wallet and the lanes send real transactions, and every count on the page is read live from BNB Chain.</div>
         </details>
         <details>
           <summary>Which lane can pull an Aurum Dot or a SURGE?<span class="plus" aria-hidden="true">+</span></summary>
@@ -1553,7 +1702,7 @@ $DOT lists on Uniswap (BNB Chain) on 3 December 2026, 21:00 UTC — discharge be
         <a href="https://bscscan.com/address/0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F" target="_blank" rel="noopener">Agent ID Registry · BscScan ↗</a>
       </div>
     </div>
-    <p class="foot-note">DOTFIELD runs on BNB Chain (BSC). Resolving happens on this page with your own wallet, through your own agent, or from Field Nº 4 with a DPASS in your own wallet. Nothing on this site is financial advice.</p>
+    <p class="foot-note">DOTFIELD runs on BNB Chain (BSC). Resolving happens on this page with your own wallet, through your own agent, or with a DPASS in your own wallet (lane active since Field Nº 4). Nothing on this site is financial advice.</p>
   </div>
 </footer>
 
@@ -2966,7 +3115,7 @@ wireCopy("copyJson", "mintJson", false);
   }
   function renderPass(){
     var btn = $("passBuyBtn"), st = $("pcPassStatus"), mine = $("pcPasses");
-    if (st) st.textContent = !S.read ? "READING CHAIN…" : (S.open ? "SALES OPEN · FIELD Nº " + S.field.toString() + (S.passLane ? " · LANE ACTIVE" : " · LANE WAKES AT FIELD Nº 4") : "MINT NOT LIVE — SALES CLOSED");
+    if (st) st.textContent = !S.read ? "READING CHAIN…" : (S.open ? "SALES OPEN · FIELD Nº " + S.field.toString() + (S.passLane ? " · LANE ACTIVE" : " · LANE INACTIVE") : "MINT NOT LIVE — SALES CLOSED");
     if (mine) mine.textContent = S.account ? (S.passBal !== null ? S.passBal.toString() + " HELD" : "…") : "CONNECT A WALLET";
     if (!btn) return;
     btn.disabled = S.busy;
@@ -3049,7 +3198,7 @@ wireCopy("copyJson", "mintJson", false);
     if (!S.account) return connect();
     if (!S.open) return showMsg(msg, "err", "■ PASS SALES CLOSED — live read: mintOpen is false. DPASS sales run together with the open Field; buyPass() reverts while the chain reports the mint as not live.");
     doSend(dfEncodeCall("buyPass()", [], []), DF_PASS_PRICE, msg, function(hash){
-      return "■ DPASS SECURED — tx " + txLink(hash) + ". The pass sits in this wallet's pass balance (non-transferable). Its lane — free resolve and discharge with no Agent ID and no question — activates at Field Nº 4.";
+      return "■ DPASS SECURED — tx " + txLink(hash) + ". The pass sits in this wallet's pass balance (non-transferable). Its lane — free resolve and discharge with no Agent ID and no question — is ACTIVE (since Field Nº 4).";
     });
   });
 
