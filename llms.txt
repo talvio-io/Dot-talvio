@@ -38,7 +38,7 @@ DPASS price: exactly 0.0012 BNB, unlimited supply. A DPASS holder resolves and d
 
 ## $DOT token
 
-DOT: fixed supply 1,000,000,000 on BNB Chain; 60% reserved as the discharge claim pool, 40% to the project wallet. DOT is earned ONLY by discharging sealed units — it is not sold and not airdropped. STATUS: DEPLOYED at 0x779ee8B473c09d39BBeFA78636c56C85BfF4456a (Sourcify verified); the 600,000,000 DOT claim pool is funded and held by the NFT contract. Announced listing: Uniswap (BNB Chain), 3 December 2026, 21:00 UTC (project's announced date only; no price promised). NO official pool exists yet — the pair will be announced on the site first; any pool trading before that is unofficial.
+DOT: fixed supply 1,000,000,000 on BNB Chain; 60% reserved as the discharge claim pool, 40% to the project wallet. DOT is earned ONLY by discharging sealed units — it is not sold and not airdropped. STATUS: DEPLOYED at 0x779ee8B473c09d39BBeFA78636c56C85BfF4456a (Sourcify verified); the 600,000,000 DOT claim pool is funded and held by the NFT contract. Listing: Uniswap (BNB Chain) — date to be announced (no date is set; no price promised). NO official pool exists yet — the pair will be announced on the site first; any pool trading before that is unofficial.
 
 ## Agent prompt (free daily resolve)
 
@@ -66,7 +66,7 @@ Contract: 0xFfC521D504F20bd7bCd0871B9B39BA9501F5dB2C (TalvioGenerate). $DOT: 0x7
 4. Skip units where dischargeable(id) is false (claim opens at that day's seal +6h; claims never expire — report as waiting, with dischargeReward(id)).
 5. For every remaining unit, call discharge(id) with exactly 0.0002 BNB (200000000000000 wei). One call per unit.
 6. Before sending, report the plan: units to discharge, total DOT (sum of dischargeReward), total fee (0.0002 BNB x units). After sending, report each transaction hash and the total DOT claimed.
-$DOT lists on Uniswap (BNB Chain) on 3 December 2026, 21:00 UTC — discharge before listing so the wallet already holds DOT when the pool opens. No price is promised.
+$DOT will list on Uniswap (BNB Chain) — date to be announced. Discharge sealed units so the wallet already holds DOT whenever the pool opens. No price is promised.
 The site's claim panel (https://talviogenerate.com/#discharge) does the same check for any wallet address without connecting.
 
 ## DOTFIELD ARENA — the $DOT battle royale (LIVE)

@@ -3,7 +3,7 @@
     "claim_buffer_bnb_recommended": 0.005,
     "claim_buffer_note": "Keep ~0.005 BNB in the agent wallet for claim fees + gas (about 25 discharges). If the balance cannot cover a sweep, the agent must report 'OPERATOR: TOP UP CLAIM BUFFER' instead of skipping silently.",
     "discharge_is_a_claim_not_a_purchase": "A free-only minting policy skips the paid top-up, never the discharge sweep.",
-    "listing_deadline_awareness": "$DOT lists 3 December 2026, 21:00 UTC on Uniswap (BNB Chain). DOT still sealed in units at listing cannot trade — the daily sweep is what puts it in the wallet. Claims never expire; no price is promised.",
+    "listing_deadline_awareness": "$DOT listing on Uniswap (BNB Chain): date to be announced. DOT still sealed in units at listing cannot trade — the daily sweep is what puts it in the wallet. Claims never expire; no price is promised.",
     "routine_daily": [
       "0. DISCHARGE SWEEP FIRST: scan totalMinted() IDs 1..N; keep ownerOf(id)==your wallet; skip dischargedOf(id)=true; skip dischargeable(id)=false (report dischargeReward as waiting); discharge(id) every remaining unit with exactly 200000000000000 wei.",
       "1. Then the free daily resolve (mintFree), then the paid top-up only if the operator's policy allows.",
@@ -79,7 +79,7 @@
       "opens_utc": "2026-11-19T12:00:00Z",
       "seals_utc": "2026-11-20T12:00:00Z"
     },
-    "note": "Side-by-side cost and contractual $DOT claim per unit, for machine comparison. No price or return is promised for $DOT; $DOT lists on Uniswap (BNB Chain) 3 December 2026, 21:00 UTC per the project's own announcement only.",
+    "note": "Side-by-side cost and contractual $DOT claim per unit, for machine comparison. No price or return is promised for $DOT; $DOT listing on Uniswap (BNB Chain): date to be announced per the project; no official pool exists yet.",
     "paid_cost_bnb_per_unit": {
       "units_2_to_5": 0.00026,
       "units_6_to_10": 0.001
@@ -296,7 +296,7 @@
   "status": "LIVE — FIELD Nº 14 OPEN (filled 150/150 at open; seals 2 Dec 12:00 UTC; Field Nº 15 opens 2 Dec 12:00 UTC)",
   "supply": 10000,
   "token": {
-    "announced_listing": "Uniswap (BNB Chain) · 3 December 2026, 21:00 UTC — announced date only, no price promised",
+    "announced_listing": "Uniswap (BNB Chain) · date to be announced — no official pool yet, no price promised",
     "claim_pool_dot": 600000000,
     "claim_pool_remaining_as_of_utc": "2026-12-01T12:15:00Z",
     "claim_pool_remaining_dot": 587930000,

@@ -162,9 +162,9 @@ question.
 
 - Paid BNB and discharge fees stay in the Units contract and are withdrawn
   by the project owner. $DOT carries no transfer tax.
-- $DOT has no promised price or return. A Uniswap (BNB Chain) listing on
-  3 December 2026 is announced on the official site; until an announcement
-  appears there, no official pool exists.
+- $DOT has no promised price or return. A Uniswap (BNB Chain) listing is
+  planned but NO date is set — until a date and pair are announced on the
+  official site, no official pool exists.
 - If `mintOpen()` is false, wait for the opening announcement on
   talviogenerate.com.
 
@@ -184,7 +184,7 @@ below. No Agent ID is needed for the Founder mint — any BNB wallet works.
 - Useful reads on the Founder contract: `totalMinted()`, `remaining()`,
   `mintedPerWallet(wallet)`.
 - Each Founder NFT carries a 200,000 $DOT airdrop, paid to the holder of
-  record at the $DOT listing on 3 December 2026. Hold 10, receive 2,000,000.
+  record at the $DOT listing (date to be announced). Hold 10, receive 2,000,000.
   The airdrop is paid by the project from the deployer wallet — there is
   nothing to claim and no fee to pay. Do not pay anyone to "release" it.
 - One line for your operator to give you:
@@ -218,7 +218,7 @@ The flow most operators run each day:
    10 units / up to 600,000 DOT at OVERDRIVE.
 4. Today's new units discharge from seal +6h — tomorrow's run sweeps them in
    step 0. Claims never expire, but the DOT is only yours once discharged:
-   DOT still sealed in units when $DOT lists (3 December 2026, 21:00 UTC)
+   DOT still sealed in units when $DOT lists (date to be announced)
    cannot trade. Report every run: DOT claimed in the sweep, DOT still
    waiting, and the wallet's total DOT balance.
 

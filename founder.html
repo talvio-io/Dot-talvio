@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DOTFIELD Founder — 500 only · talviogenerate.com</title>
-<meta name="description" content="The DOTFIELD Founder edition: 500 dot-crown NFTs at 0.002 BNB. Each carries a 200,000 $DOT airdrop at the 3 December listing.">
+<meta name="description" content="The DOTFIELD Founder edition: 500 dot-crown NFTs at 0.002 BNB. Each carries a 200,000 $DOT airdrop at the $DOT listing (date to be announced).">
 <meta property="og:title" content="DOTFIELD Founder — 500 only">
 <meta property="og:description" content="0.002 BNB · each Founder carries 200,000 $DOT at listing · One dot. Ten thousand machines.">
 <meta property="og:image" content="https://talviogenerate.com/founder/images/1.jpg">
@@ -66,18 +66,14 @@
 <div class="wrap">
   <div class="kicker">DOTFIELD · Founder Edition · BNB Chain</div>
   <h1>THE DOT<br><span class="g">CROWN.</span></h1>
-  <p class="sub">Five hundred founders, no more. The crown is struck once, for the wallets that were here before the listing. <b>Each Founder NFT carries a 200,000 $DOT airdrop</b>, paid to the holder of record when $DOT lists on 3 December.</p>
+  <p class="sub">Five hundred founders, no more. The crown is struck once, for the wallets that were here before the listing. <b>Each Founder NFT carries a 200,000 $DOT airdrop</b>, paid to the holder of record when $DOT lists — date to be announced.</p>
 
   <div class="hero"><img src="founder/images/1.jpg" alt="DOTFIELD Founder Nº 001"></div>
 
   <div class="countbox">
-    <span class="n" id="cdD">—</span><span class="u">DAYS</span>
-    <span class="n" id="cdH">—</span><span class="u">HRS</span>
-    <span class="n" id="cdM">—</span><span class="u">MIN</span>
-    <span class="n" id="cdS">—</span><span class="u">SEC</span>
-    <span class="note">until $DOT lists on 3 December — the moment every Founder is paid <b style="color:var(--bone)">200,000 DOT per NFT</b>. Free grind pays 60,000 DOT a day. The crown pays 200,000 at once.</span>
+    <span class="n" style="font-size:22px;letter-spacing:.08em">LISTING — DATE TO BE ANNOUNCED</span>
+    <span class="note">Every Founder is paid <b style="color:var(--bone)">200,000 DOT per NFT</b> at the $DOT listing, whenever the date is set. Free grind pays 60,000 DOT a day. The crown pays 200,000 at once.</span>
   </div>
-
   <div class="stats">
     <div class="stat"><div class="k">Minted</div><div class="v" id="stMinted">—</div></div>
     <div class="stat"><div class="k">Remaining</div><div class="v" id="stRemain">—</div></div>
@@ -102,7 +98,7 @@
   <div class="film"><video src="founder/founder-promo.mp4" poster="founder/images/1.jpg" autoplay muted loop playsinline controls preload="metadata"></video></div>
 
   <div class="perks">
-    <div class="perk"><div class="t">200,000 $DOT</div><div class="d">Every Founder NFT = 200,000 $DOT at the 3 December listing, sent to the wallet holding it. Hold 10, receive 2,000,000.</div></div>
+    <div class="perk"><div class="t">200,000 $DOT</div><div class="d">Every Founder NFT = 200,000 $DOT at the $DOT listing (date to be announced), sent to the wallet holding it. Hold 10, receive 2,000,000.</div></div>
     <div class="perk"><div class="t">500, fixed forever</div><div class="d">Supply and price are constants in the contract. No second run, no price change, no owner mint.</div></div>
     <div class="perk"><div class="t">The Founders wall</div><div class="d">Founder numbers are struck in order, Nº 001 to Nº 500. Early numbers are gone for good once taken.</div></div>
     <div class="perk"><div class="t">One dot</div><div class="d">The crown is drawn in DOTFIELD's own dot language — the same dots that resolve the daily field.</div></div>
@@ -229,7 +225,7 @@ $("mintBtn").onclick = async () => {
       if (i === 39) throw new Error("Timed out waiting for confirmation.");
       await new Promise(res => setTimeout(res, 3000));
     }
-    $("status").innerHTML = '<span class="ok">Struck. You are a Founder.</span> Your 200,000 $DOT per NFT lands at the 3 December listing.';
+    $("status").innerHTML = '<span class="ok">Struck. You are a Founder.</span> Your 200,000 $DOT per NFT lands at the $DOT listing (date to be announced).';
     readState();
   } catch (e) {
     $("status").innerHTML = '<span class="err">' + (e.message || e) + '</span>';
@@ -237,7 +233,7 @@ $("mintBtn").onclick = async () => {
 };
 function fillAgent(){
   if (FOUNDER_ADDR.startsWith("0x")) {
-    $("agentCmd").textContent = "Mint 1 DOTFIELD Founder NFT: call mint(1) on " + FOUNDER_ADDR + " (BNB Chain), value exactly 0.002 BNB. Max 10 per wallet. Each NFT carries a 200,000 $DOT airdrop at the 3 December listing.";
+    $("agentCmd").textContent = "Mint 1 DOTFIELD Founder NFT: call mint(1) on " + FOUNDER_ADDR + " (BNB Chain), value exactly 0.002 BNB. Max 10 per wallet. Each NFT carries a 200,000 $DOT airdrop at the $DOT listing (date to be announced).";
     $("agentRaw").textContent = 'cast send ' + FOUNDER_ADDR + ' "mint(uint256)" 1 --value 0.002ether --rpc-url https://bsc-dataseed.binance.org · selector 0xa0712d68 · check mintOpen() first';
   } else {
     $("agentCmd").textContent = "The Founder contract lands at launch — this line fills itself in with the mint command the moment the contract is live.";
@@ -247,18 +243,7 @@ function fillAgent(){
 $("copyBtn").onclick = async () => {
   try { await navigator.clipboard.writeText($("agentCmd").textContent); $("copyBtn").textContent = "COPIED"; setTimeout(() => $("copyBtn").textContent = "COPY THE LINE", 1600); } catch(e) {}
 };
-(function countdown(){
-  const T = Date.UTC(2026, 11, 3, 12, 0, 0);
-  const pad = n => String(n).padStart(2, "0");
-  function tick(){
-    let s = Math.max(0, Math.floor((T - Date.now()) / 1000));
-    $("cdD").textContent = Math.floor(s / 86400);
-    $("cdH").textContent = pad(Math.floor(s % 86400 / 3600));
-    $("cdM").textContent = pad(Math.floor(s % 3600 / 60));
-    $("cdS").textContent = pad(s % 60);
-  }
-  tick(); setInterval(tick, 1000);
-})();
+(function countdown(){ /* listing date TBA — no countdown */ })();
 async function loadWall(){
   if (!FOUNDER_ADDR.startsWith("0x")) return;
   try {
@@ -281,7 +266,7 @@ async function loadWall(){
     const counts = {};
     owners.forEach(o => { if (o) { const a = "0x" + o.slice(-40); counts[a] = (counts[a] || 0) + 1; } });
     const wallets = Object.keys(counts).length;
-    $("wallHead").innerHTML = '<span class="g">' + tm + ' founder' + (tm > 1 ? 's' : '') + '</span> · ' + wallets + ' wallet' + (wallets > 1 ? 's' : '') + ' · ' + (tm * 200000).toLocaleString("en-US") + ' DOT reserved for the 3 December drop';
+    $("wallHead").innerHTML = '<span class="g">' + tm + ' founder' + (tm > 1 ? 's' : '') + '</span> · ' + wallets + ' wallet' + (wallets > 1 ? 's' : '') + ' · ' + (tm * 200000).toLocaleString("en-US") + ' DOT reserved for the listing drop (date to be announced)';
     $("wallGrid").innerHTML = owners.map((o, idx) => {
       if (!o) return "";
       const a = "0x" + o.slice(-40);
